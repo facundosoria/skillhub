@@ -19,19 +19,28 @@ sumaron OAuth, el mapa de dependencias entre servicios y el monitoreo de infraes
 [CREDITOS.md](CREDITOS.md).
 
 <p align="center">
-  <img src="assets/mcp.gif" alt="Claude Code busca en Skill Hub la convención de errores de Java, la lee, propone una revisión por MCP y la propuesta aparece en la pantalla de revisión" width="820">
+  <img src="assets/catalogo.gif" alt="El catálogo con las convenciones cargadas: se busca ProblemDetail y se abre la convención de Java con la regla, el motivo y el código de ejemplo" width="820">
   <br>
-  <sub>Un agente consulta el catálogo por MCP antes de escribir código y propone una mejora. La sesión de Claude Code fue real; la terminal es una reproducción de esa sesión.</sub>
+  <sub>El catálogo con las convenciones cargadas: se busca por tarea y se abre la regla con su motivo y su ejemplo. Datos de demo.</sub>
 </p>
 
 ## Qué hace
 
 ### Catálogo con búsqueda full-text
 
-<p align="center"><img src="assets/catalogo.gif" alt="Búsqueda de ProblemDetail en el catálogo y apertura de la convención con el código resaltado" width="760"></p>
-
 Cada convención es un markdown con regla, motivo y ejemplo. La búsqueda usa el full-text de PostgreSQL y, si no
 encuentra nada, cae a una búsqueda laxa y después a trigramas.
+
+### El agente del IDE consulta por MCP
+
+<p align="center">
+  <img src="assets/mcp.gif" alt="Claude Code busca en Skill Hub la convención de errores de Java, la lee, propone una revisión por MCP y la propuesta aparece en la pantalla de revisión" width="820">
+  <br>
+  <sub>Un agente consulta el catálogo por MCP antes de escribir código y propone una mejora. La sesión de Claude Code fue real; la terminal es una reproducción de esa sesión.</sub>
+</p>
+
+El agente busca la convención antes de escribir código, y si la encuentra incompleta propone una revisión que
+después aprueba una persona.
 
 ### Editor con chequeos en vivo
 
